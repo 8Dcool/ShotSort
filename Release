@@ -1,0 +1,18 @@
+Origin: 8DCool
+Label: 8DCool · ShotSort
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64
+Components: main
+Description: ShotSort - Automatically sort screenshots into albums by app
+Date: Wed, 30 Dec 2026 09:38:21 GMT
+MD5Sum:
+ b60ceb5b5cb3b820a2bf0424e17a6e0f 1035 Packages
+ 5f62f33a52b8a415b5b2e42d86b46ca8 779 Packages.bz2
+ fcf64f58c6ed800c24f171d6cb96902e 730 Packages.gz
+ cbb52ff0e1349e1d83336761781a8a5a 768 Packages.xz
+SHA256:
+ 64951a55aa2782e117330fc98efa7484c16dff56d5f7e389f1431b1c72bbb8a0 1035 Packages
+ a53c3aaa7e14bd12f7d792cb29e12e0a0728c8b57dc81d9b0ed5b51cea66f456 779 Packages.bz2
+ a857cba16b420d9e0fe8a8d61b0778d0fbc09ff681440b9e7e159f6e354a82d8 730 Packages.gz
+ 02d9af89552aa013ed88332a712a8810f73bbab09a5d6419c508615683f58195 768 Packages.xz
