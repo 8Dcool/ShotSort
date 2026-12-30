@@ -1,0 +1,13 @@
+Package: com.8dcool.shotsort
+Name: ShotSort
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 按应用自动分类截图并创建相簿 / Automatically sort screenshots into albums by app
+ ShotSort 将新截图按 App 名称归类到「照片」中的相簿。例如，微信截图会加入「微信-Screenshot」。相簿不存在时自动创建，原图保留在图库中，无需设置。
+ .
+ ShotSort adds each new screenshot to an album in Photos named after the current app, such as Safari-Screenshot. It creates the album if needed, with no setup or duplicate photos.
+Maintainer: ShotSort Contributors
+Author: 8DCool
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: local.screenshotalbums.tweak, local.8dcool.screenshotalbums
