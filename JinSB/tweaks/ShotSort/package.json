@@ -1,0 +1,12 @@
+{
+  "id":"com.8dcool.shotsort.jinsb",
+  "name":"ShotSort",
+  "version":"0.1.0",
+  "author":"8DCool",
+  "section":"Utilities",
+  "description":"按应用分类截图，需安装 ShotSort 助手，截图时会打开助手。Experimental screenshot sorting by app. Requires ShotSort Helper and opens it after capture.",
+  "prefs":[
+    {"kind":"note","title":"先安装并打开助手，授权照片完整访问。Open ShotSort Helper first and grant full Photos access."},
+    {"kind":"switch","key":"openHelper","title":"截图后打开助手 / Open helper after capture","default":false}
+  ]
+}
